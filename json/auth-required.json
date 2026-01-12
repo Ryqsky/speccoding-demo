@@ -1,0 +1,8 @@
+{
+  "code": -401,
+  "msg": "用户未授权，请先完成授权",
+  "data": {
+    "hadAuth": false,
+    "maintenance": false
+  }
+}

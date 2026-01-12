@@ -1,0 +1,9 @@
+{
+  "code": 0,
+  "msg": "success",
+  "data": {
+    "hadAuth": true,
+    "maintenance": false,
+    "userId": "user_123456"
+  }
+}
